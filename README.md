@@ -166,4 +166,4 @@ The collection script updates the raw responses and manifest. Review those chang
 - BCB SGS portal: <https://www3.bcb.gov.br/sgspub/>
 - BCB Resolution CMN 4,966/2021: <https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4966>
 - Brazil Provisional Measure 1,292/2025: <https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1292.htm>
-- See [`docs/sources.md`](docs/sources.md) for source notes.
+- See [`docs/sources.md`](docs/sources.md) for source notes
