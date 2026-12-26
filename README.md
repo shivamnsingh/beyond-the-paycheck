@@ -121,7 +121,6 @@ beyond-the-paycheck/
 │   ├── raw/                         # Original BCB SGS JSON responses and manifest
 │   └── processed/                   # Merged monthly CSV
 ├── docs/
-│   ├── failed_deduction_framework.md
 │   ├── research_memo.md
 │   └── sources.md
 ├── notebooks/
